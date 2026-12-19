@@ -1,0 +1,9 @@
+organisers/
+__pycache__/
+*.pyc
+.env
+sft_train.jsonl
+data/
+
+# local scratch from ctr.run is fine to commit; keep the big per-call logs out
+runs/*/stdout.log

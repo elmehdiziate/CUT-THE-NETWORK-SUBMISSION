@@ -1,0 +1,7 @@
+{
+ "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "adapter": "adapter/",
+ "drafter": "streams.train_it.lists_llm:draft",
+ "history": 6,
+ "maya": "full"
+}

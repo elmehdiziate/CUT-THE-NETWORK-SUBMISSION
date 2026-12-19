@@ -1,0 +1,116 @@
+[
+ {
+  "name": "floor-dev-off",
+  "system": "Rules-only floor",
+  "arm": "off",
+  "split_desks": "dev"
+ },
+ {
+  "name": "maya-dev-off",
+  "system": "Maya staffing start",
+  "arm": "off",
+  "split_desks": "dev"
+ },
+ {
+  "name": "maya-dev-on",
+  "system": "Maya staffing start",
+  "arm": "on",
+  "split_desks": "dev"
+ },
+ {
+  "name": "maya-dev-full",
+  "system": "Maya staffing start",
+  "arm": "full",
+  "split_desks": "dev"
+ },
+ {
+  "name": "ceiling-dev-off",
+  "system": "Format ceiling (oracle reads the prompt)",
+  "arm": "off",
+  "split_desks": "dev"
+ },
+ {
+  "name": "ceiling-dev-on",
+  "system": "Format ceiling (oracle reads the prompt)",
+  "arm": "on",
+  "split_desks": "dev"
+ },
+ {
+  "name": "ceiling-dev-full",
+  "system": "Format ceiling (oracle reads the prompt)",
+  "arm": "full",
+  "split_desks": "dev"
+ },
+ {
+  "name": "maya-val-full",
+  "system": "Maya staffing start",
+  "arm": "full",
+  "split_desks": "validation (6 held-out train desks)"
+ },
+ {
+  "name": "ceiling-val-full",
+  "system": "Format ceiling (oracle reads the prompt)",
+  "arm": "full",
+  "split_desks": "validation (6 held-out train desks)"
+ },
+ {
+  "name": "qwen15b-val-full",
+  "system": "Ours: Qwen2.5-1.5B-Instruct + LoRA, queues format",
+  "arm": "full",
+  "split_desks": "validation (6 held-out train desks)"
+ },
+ {
+  "name": "qwen15b-dev-full",
+  "system": "Ours: Qwen2.5-1.5B-Instruct + LoRA, queues format",
+  "arm": "full",
+  "split_desks": "dev"
+ },
+ {
+  "name": "qwen15b-dev-on",
+  "system": "Ours: Qwen2.5-1.5B-Instruct + LoRA, queues format",
+  "arm": "on",
+  "split_desks": "dev"
+ },
+ {
+  "name": "qwen15b-dev-off",
+  "system": "Ours: Qwen2.5-1.5B-Instruct + LoRA, queues format",
+  "arm": "off",
+  "split_desks": "dev"
+ },
+ {
+  "name": "qwen15b-zeroshot-dev-full",
+  "system": "Qwen2.5-1.5B-Instruct untrained (zero-shot)",
+  "arm": "full",
+  "split_desks": "dev"
+ },
+ {
+  "name": "qwen05b-val-full",
+  "system": "Ours: Qwen2.5-0.5B-Instruct + LoRA, queues format",
+  "arm": "full",
+  "split_desks": "validation (6 held-out train desks)"
+ },
+ {
+  "name": "qwen05b-dev-full",
+  "system": "Ours: Qwen2.5-0.5B-Instruct + LoRA, queues format",
+  "arm": "full",
+  "split_desks": "dev"
+ },
+ {
+  "name": "qwen05b-dev-on",
+  "system": "Ours: Qwen2.5-0.5B-Instruct + LoRA, queues format",
+  "arm": "on",
+  "split_desks": "dev"
+ },
+ {
+  "name": "qwen05b-dev-off",
+  "system": "Ours: Qwen2.5-0.5B-Instruct + LoRA, queues format",
+  "arm": "off",
+  "split_desks": "dev"
+ },
+ {
+  "name": "qwen05b-zeroshot-dev-full",
+  "system": "Qwen2.5-0.5B-Instruct untrained (zero-shot)",
+  "arm": "full",
+  "split_desks": "dev"
+ }
+]

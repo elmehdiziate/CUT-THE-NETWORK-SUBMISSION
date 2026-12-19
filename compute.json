@@ -1,0 +1,10 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "licence": "Apache-2.0",
+ "params_b": 1.5,
+ "gpu": "T4",
+ "train_gpu_hours": 3.007,
+ "eval_gpu_hours": 0.702,
+ "tokens_per_plan": 849,
+ "note": "Submitted model only. eval_gpu_hours and tokens_per_plan are from the overnight dev/validation scoring; notebooks/02_submission.ipynb rewrites this file with Sunday's numbers. Every GPU run of the weekend, including failed attempts, is in results/compute_log.json."
+}

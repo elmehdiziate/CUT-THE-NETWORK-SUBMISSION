@@ -1,0 +1,15 @@
+{
+  "tasks": 240,
+  "right_first_time": 0.75,
+  "mean_correction_rounds": 1.396,
+  "unresolved": 55,
+  "escalation_cases_first_time": 1.0,
+  "run": "qwen05b-dev-on",
+  "split": "dev",
+  "drafter": "streams.train_it.hf_llm:draft",
+  "maya_arm": "on",
+  "wall_clock_hours": 0.1067,
+  "gpu": "T4",
+  "gpu_hours": 0.1067,
+  "machine": "Linux-6.18.55+-x86_64-with-glibc2.39"
+}

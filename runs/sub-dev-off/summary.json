@@ -1,0 +1,15 @@
+{
+  "tasks": 240,
+  "right_first_time": 0.6083,
+  "mean_correction_rounds": 2.35,
+  "unresolved": 94,
+  "escalation_cases_first_time": 0.8043,
+  "run": "sub-dev-off",
+  "split": "dev",
+  "drafter": "streams.train_it.lists_llm:draft",
+  "maya_arm": "off",
+  "wall_clock_hours": 0.1542,
+  "gpu": "T4",
+  "gpu_hours": 0.1542,
+  "machine": "Linux-6.18.55+-x86_64-with-glibc2.39"
+}

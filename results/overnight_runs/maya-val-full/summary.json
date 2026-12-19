@@ -1,0 +1,15 @@
+{
+  "tasks": 240,
+  "right_first_time": 0.55,
+  "mean_correction_rounds": 2.7,
+  "unresolved": 108,
+  "escalation_cases_first_time": 1.0,
+  "run": "maya-val-full",
+  "split": "train",
+  "drafter": "baselines.maya_staffing:draft",
+  "maya_arm": "full",
+  "wall_clock_hours": 0.0,
+  "gpu": "none",
+  "gpu_hours": 0.0,
+  "machine": "Linux-6.18.55+-x86_64-with-glibc2.39"
+}

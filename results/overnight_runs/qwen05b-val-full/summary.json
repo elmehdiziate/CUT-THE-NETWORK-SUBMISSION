@@ -1,0 +1,15 @@
+{
+  "tasks": 240,
+  "right_first_time": 0.975,
+  "mean_correction_rounds": 0.15,
+  "unresolved": 6,
+  "escalation_cases_first_time": 1.0,
+  "run": "qwen05b-val-full",
+  "split": "train",
+  "drafter": "streams.train_it.hf_llm:draft",
+  "maya_arm": "full",
+  "wall_clock_hours": 0.0532,
+  "gpu": "T4",
+  "gpu_hours": 0.0532,
+  "machine": "Linux-6.18.55+-x86_64-with-glibc2.39"
+}
