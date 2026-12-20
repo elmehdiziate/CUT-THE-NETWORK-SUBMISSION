@@ -1,44 +1,33 @@
-# WRITEUP · `STAG` · Stream 1 (Train it)
+# One letter for a team
 
-## What we built
-Qwen2.5-1.5B-Instruct (Apache 2.0) with a LoRA adapter, on top of Maya. Maya applies the written rules and the human context, handles escalation and routes the approver. **The model chooses the people.** It reads the desk's past approved plans, works out the desk's unwritten habit, and writes the person IDs for the new request.
+**STAG · Stream 1** · Qwen/Qwen3-8B · Apache 2.0 · LoRA rank 16
 
-The key design choice is the **queues view**: we show the eligible people in five generic orders (fewest hours, most senior, cheapest, most rested, best fit), for each of 6 past plans (with who was approved) and for the new request. The model answers `{"habit": ..., "assigned": [...]}`. That turns a numeric comparison across tables, which small models are bad at, into pattern matching, which they're good at.
+We wanted to avoid copying long staff IDs. We give each possible team a letter and train Qwen to pick one. With full context we gained 129 first-pass approvals over Maya on eight new dev desks.
 
-## Results (dev, 240 tasks, right first time)
+## How we pick a team
 
-| Human context | Maya start | Ours | Best possible |
-|---|---|---|---|
-| full | 46.2% | **99.6%** | 100% |
-| on | 42.5% | **88.8%** | 89.2% |
-| off | 30.8% | **60.8%** | 60.8% |
+Maya checks eligibility and handles escalations. Our helper ranks eligible staff five ways, favouring fewer hours, higher grade, lower cost, longer rest or better task fit. It takes the requested number of people from each list. Identical teams share a letter.
 
-**Gain over the Maya start: +53.4 points at full** (+46.3 on, +30.0 off). Mean correction rounds at full: 3.23 → 0.03. `--history 6`. Untrained same model: 58.3%. Validation (6 held-out train desks): 99.6%. Defence-style desks: 30/30, 29/30, and 40/40 on validation. The human context is worth 38.8 points to us (off → full), and the approver context alone 10.8 (on → full).
+We repeat this on past plans and count how often each ranking matched the approved team. We use up to six plans, starting with those where the rankings disagree most. Qwen sees local staff numbers, rankings and counts. We follow its letter even if another option has a higher count. Invalid letters fall back to Maya. Maya routes the plan for approval.
 
-## What worked
-Three things made the difference. First, **checking the prompt before training**: a perfect reader of the queues view scores 100 / 89.2 / 60.8%, the organisers' best possible, so all the information a model needs is there. Second, **turning the choice into pattern matching**: the queues view plus a short answer that names the habit before the people. Third, **training for a skill rather than for desks**: balanced habits, random past plans per example, no desk names, and 6 desks held out to prove it generalises.
+The tools are Maya’s `shortlist`, `context_for` and `_plan`, plus our `proposals`, `past_matches`, `make_case` and `make_plan`. The drafter calls vLLM through `CTR_BASE_URL` with thinking off, temperature zero and one output token.
 
-## Why the number holds up
-We held back 6 train desks as validation, and the score there matches dev, so nothing was memorised. A perfect reader of our prompt reaches exactly the organisers' best possible at every setting, and our misses at *on* and *off* are the same tasks it misses: at those settings the information is absent. Across all of dev the model made **one** genuine slip. Served through vLLM via `CTR_BASE_URL`, as the organisers rerun entries, it gave the same outcome on all 240 dev tasks at each setting. 128 dev tasks are right only because the model's choice differed from Maya's wrong pick, which proves the model is doing the choosing.
+## Training
 
-## Training and cost
-LoRA r16 on all linear layers, loss on the answer only, 2,248 examples (281 steps), 3.0 GPU h on one T4. Data from the **train split only**: habits balanced (about 600 examples each), random 6-of-12 past plans per example. **One model for all three settings:** instead of a separate training set per `--maya` setting, each example is built under a random setting (full 50%, on 25%, off 25%), and the same adapter is scored at each. **849 tokens per approved plan**, about 1 s per task on a T4. A 0.5B variant scored 85.0% and cost *more* per approved plan (1,744 tokens), because it needed more retries.
+We used only the kit’s 36 training desks with full context. We skipped 271 escalations and 146 single-option requests. For the remaining 1,023 we shuffled options and varied the history limit across 2, 6 and 12. The current approval supplied only the target letter.
 
-## What didn't work
-Attempt 1 (0.5B, raw-number shortlist) scored *below* Maya: it named the right habit at chance level and leaned on shortcuts (the desk name, Maya's suggestion). We'd wrongly assumed the fallback kept us above Maya. It only catches broken answers. Attempt 2 (rank columns, 60 steps) collapsed onto the most common habit. The fixes:
-- check that the prompt contains the answer before training (perfect-reader test)
-- remove the shortcuts
-- balance the habits
-- keep a validation split
-- use a slightly bigger model
+We trained on 3,069 examples for one epoch (384 updates, batch size 8, peak learning rate 0.00008). We used PyTorch, Transformers, PEFT and bitsandbytes with 4-bit NF4 on one A100 80 GB for 0.091 GPU-hours.
 
-## Every tool the model's entry uses (declared)
-1. **Maya:** gates on the rules and human context, escalation, shortlist, approver routing (`baselines/maya_llm.py`).
-2. **Queues view of the shortlist** (`streams/train_it/lists_llm.py`): five generic orderings, no desk-specific logic.
-3. **Answer check:** right headcount and on the shortlist, otherwise Maya's pick.
-4. A request for **JSON-schema constrained output**. vLLM 0.35 declined it (HTTP 400) and the drafter carried on without it, so every reported score is without it.
+## Dev results
 
-**Declared openly:** training answers carry a habit label computed by a script from each *training* desk's own approved plans. The script never runs at scoring time and has never seen dev or hidden data.
+We ran `ctr.run` with the same adapter and a history limit of six in each mode.
 
-## Risks
-A desk with too few usable past plans can't be read by any model. A habit outside the five, or a different tie-break, would not be learned. None of our 44 desks shows either.
+| Context | Maya | Ours | Gain in points | Mean rounds |
+|---|---:|---:|---:|---:|
+| Full | 46.25% | 100.00% | +53.75 | 0.00 |
+| People only | 42.50% | 89.17% | +46.67 | 0.65 |
+| Off | 30.83% | 55.83% | +25.00 | 2.65 |
+
+In full mode, 46 escalations and 194 calls used 21,727 tokens (90.53 per request), with zero fallbacks. On all 163 requests with several options the highest count pointed to one correct team. This makes dev easier. We cannot isolate the gain from training alone.
+
+All 26 people-only misses had the wrong approver. With context off, local 4-bit scoring gave 49.17% and the served BF16 model gave 55.83%. Ignoring revision notes meant retries fixed no errors.

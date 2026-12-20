@@ -1,8 +1,0 @@
-[01:25:33] [qwen05b] training Qwen/Qwen2.5-0.5B-Instruct on GPU 1: up to 400 steps / 2.0 h
-[02:43:34] [qwen05b] training finished: exit 0, 1.30 h, adapter ok = True
-[02:46:47] [qwen05b] qwen05b-val-full: right first time 97.5%, mean rounds 0.15 (3 min)
-[02:51:42] [qwen05b] qwen05b-dev-full: right first time 85.0%, mean rounds 0.80 (5 min)
-[02:58:08] [qwen05b] qwen05b-dev-on: right first time 75.0%, mean rounds 1.40 (6 min)
-[03:08:25] [qwen05b] qwen05b-dev-off: right first time 54.2%, mean rounds 2.71 (10 min)
-[03:24:54] [qwen05b] qwen05b-zeroshot-dev-full: right first time 47.1%, mean rounds 3.09 (16 min)
-[03:24:54] [qwen05b] pipeline done
