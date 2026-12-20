@@ -1,0 +1,15 @@
+{
+  "tasks": 240,
+  "right_first_time": 1.0,
+  "mean_correction_rounds": 0.0,
+  "unresolved": 0,
+  "escalation_cases_first_time": 1.0,
+  "run": "qwen3-full",
+  "split": "dev",
+  "drafter": "drafter:draft",
+  "maya_arm": "full",
+  "wall_clock_hours": 0.0072,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_hours": 0.0072,
+  "machine": "Linux-6.6.159+-x86_64-with-glibc2.39"
+}

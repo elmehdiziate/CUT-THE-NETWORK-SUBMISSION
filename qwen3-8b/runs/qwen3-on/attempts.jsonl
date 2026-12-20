@@ -1,0 +1,370 @@
+{"task_id": "D037-T013", "called": true, "tokens": 118, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P02", "D037-P03", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T013", "called": true, "tokens": 118, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P02", "D037-P03", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T013", "called": true, "tokens": 118, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P02", "D037-P03", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T013", "called": true, "tokens": 118, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P02", "D037-P03", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T013", "called": true, "tokens": 118, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P02", "D037-P03", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T013", "called": true, "tokens": 118, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P02", "D037-P03", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T014", "called": true, "tokens": 106, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T015", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T016", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T017", "called": true, "tokens": 128, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P01", "D037-P08", "D037-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D037-T018", "called": true, "tokens": 128, "fallback": false, "letter": "D", "plan": {"assigned": ["D037-P11", "D037-P12", "D037-P14"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D037-T019", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T020", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T021", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D037-P03", "D037-P08", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T021", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D037-P03", "D037-P08", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T021", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D037-P03", "D037-P08", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T021", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D037-P03", "D037-P08", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T021", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D037-P03", "D037-P08", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T021", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D037-P03", "D037-P08", "D037-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T022", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T023", "called": true, "tokens": 128, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P09", "D037-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D037-T024", "called": true, "tokens": 128, "fallback": false, "letter": "D", "plan": {"assigned": ["D037-P02", "D037-P09", "D037-P13"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D037-T025", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D037-P14"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T026", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T027", "called": true, "tokens": 128, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P06", "D037-P07", "D037-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D037-T028", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T029", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T030", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T031", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T032", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T033", "called": true, "tokens": 118, "fallback": false, "letter": "D", "plan": {"assigned": ["D037-P05"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D037-T034", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T035", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P03"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T036", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T037", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P04", "D037-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T038", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D037-T039", "called": true, "tokens": 118, "fallback": false, "letter": "C", "plan": {"assigned": ["D037-P05", "D037-P07", "D037-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D037-T040", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P06", "D037-P07", "D037-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D037-T041", "called": true, "tokens": 108, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P08", "D037-P09", "D037-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T041", "called": true, "tokens": 108, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P08", "D037-P09", "D037-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T041", "called": true, "tokens": 108, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P08", "D037-P09", "D037-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T041", "called": true, "tokens": 108, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P08", "D037-P09", "D037-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T041", "called": true, "tokens": 108, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P08", "D037-P09", "D037-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T041", "called": true, "tokens": 108, "fallback": false, "letter": "B", "plan": {"assigned": ["D037-P08", "D037-P09", "D037-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D037-T042", "called": true, "tokens": 120, "fallback": false, "letter": "A", "plan": {"assigned": ["D037-P02", "D037-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T013", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D038-P08", "D038-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T014", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D038-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T015", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D038-T016", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P04"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T017", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D038-P02"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T018", "called": true, "tokens": 128, "fallback": false, "letter": "D", "plan": {"assigned": ["D038-P03", "D038-P06"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T019", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D038-P03"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T020", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T021", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D038-P02", "D038-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T022", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D038-T023", "called": true, "tokens": 138, "fallback": false, "letter": "E", "plan": {"assigned": ["D038-P01", "D038-P02", "D038-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T024", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D038-P08", "D038-P11"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T025", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P05", "D038-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T026", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P01", "D038-P06", "D038-P11"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T027", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D038-T028", "called": true, "tokens": 128, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P01", "D038-P08", "D038-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T029", "called": true, "tokens": 112, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P01", "D038-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T030", "called": true, "tokens": 108, "fallback": false, "letter": "A", "plan": {"assigned": ["D038-P05", "D038-P09", "D038-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T031", "called": true, "tokens": 112, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P14"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T032", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D038-P05", "D038-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T033", "called": true, "tokens": 138, "fallback": false, "letter": "A", "plan": {"assigned": ["D038-P02", "D038-P03", "D038-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T034", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T035", "called": true, "tokens": 128, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P03", "D038-P07", "D038-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T036", "called": true, "tokens": 128, "fallback": false, "letter": "A", "plan": {"assigned": ["D038-P07", "D038-P08", "D038-P11"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T037", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D038-P01", "D038-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T038", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D038-T039", "called": true, "tokens": 120, "fallback": false, "letter": "C", "plan": {"assigned": ["D038-P04", "D038-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D038-T040", "called": true, "tokens": 106, "fallback": false, "letter": "B", "plan": {"assigned": ["D038-P01"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D038-T041", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D038-T042", "called": true, "tokens": 120, "fallback": false, "letter": "D", "plan": {"assigned": ["D038-P04", "D038-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T013", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T014", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D039-T015", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D039-T016", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T017", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P09", "D039-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T017", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P09", "D039-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T017", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P09", "D039-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T017", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P09", "D039-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T017", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P09", "D039-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T017", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P09", "D039-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T018", "called": true, "tokens": 112, "fallback": false, "letter": "B", "plan": {"assigned": ["D039-P03", "D039-P04"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T019", "called": true, "tokens": 120, "fallback": false, "letter": "C", "plan": {"assigned": ["D039-P05", "D039-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T020", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D039-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T021", "called": true, "tokens": 106, "fallback": false, "letter": "B", "plan": {"assigned": ["D039-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T022", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T023", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D039-T024", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P01", "D039-P04", "D039-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T025", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P05", "D039-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T025", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P05", "D039-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T025", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P05", "D039-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T025", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P05", "D039-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T025", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P05", "D039-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T025", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P05", "D039-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T026", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T027", "called": true, "tokens": 104, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P06", "D039-P12"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T028", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D039-T029", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D039-T030", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T031", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D039-P06", "D039-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T032", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P07"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T033", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P03"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T034", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D039-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T035", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D039-T036", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T037", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D039-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T038", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P02", "D039-P09", "D039-P11"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T039", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D039-T040", "called": true, "tokens": 128, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P03", "D039-P06", "D039-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T041", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D039-P03", "D039-P05"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D039-T042", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D039-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T013", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P02", "D040-P03"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T014", "called": true, "tokens": 128, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P07", "D040-P10", "D040-P13"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T015", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P01", "D040-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T016", "called": true, "tokens": 128, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P06", "D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T017", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D040-T018", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D040-T019", "called": true, "tokens": 138, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P03", "D040-P06", "D040-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T020", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P06", "D040-P12"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T021", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T022", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P12", "D040-P13"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T023", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D040-T024", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P04", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T024", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P04", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T024", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P04", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T024", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P04", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T024", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P04", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T024", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P04", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T025", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T025", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T025", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T025", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T025", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T025", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T026", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T027", "called": true, "tokens": 120, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P09", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T028", "called": true, "tokens": 138, "fallback": false, "letter": "D", "plan": {"assigned": ["D040-P05", "D040-P11", "D040-P13"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T029", "called": true, "tokens": 138, "fallback": false, "letter": "E", "plan": {"assigned": ["D040-P05", "D040-P07", "D040-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T030", "called": true, "tokens": 138, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P05", "D040-P06", "D040-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T031", "called": true, "tokens": 112, "fallback": false, "letter": "D", "plan": {"assigned": ["D040-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T032", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P01"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T033", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T033", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T033", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T033", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T033", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T033", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T034", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P01", "D040-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T034", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P01", "D040-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T034", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P01", "D040-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T034", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P01", "D040-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T034", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P01", "D040-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T034", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P01", "D040-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T035", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T035", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T035", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T035", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T035", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T035", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T036", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D040-P05"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T037", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T037", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T037", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T037", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T037", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T037", "called": true, "tokens": 120, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P03", "D040-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T038", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D040-P02", "D040-P08", "D040-P14"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T039", "called": true, "tokens": 138, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P05", "D040-P10", "D040-P13"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D040-T040", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D040-T041", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D040-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D040-T042", "called": true, "tokens": 128, "fallback": false, "letter": "D", "plan": {"assigned": ["D040-P02", "D040-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T013", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T014", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D041-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T015", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D041-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T016", "called": true, "tokens": 108, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P02", "D041-P10", "D041-P11"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D041-T017", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D041-P05", "D041-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T017", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D041-P05", "D041-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T017", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D041-P05", "D041-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T017", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D041-P05", "D041-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T017", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D041-P05", "D041-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T017", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D041-P05", "D041-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T018", "called": true, "tokens": 112, "fallback": false, "letter": "B", "plan": {"assigned": ["D041-P03", "D041-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D041-T019", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D041-T020", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D041-T021", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D041-T022", "called": true, "tokens": 106, "fallback": false, "letter": "B", "plan": {"assigned": ["D041-P04"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T023", "called": true, "tokens": 112, "fallback": false, "letter": "D", "plan": {"assigned": ["D041-P03"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D041-T024", "called": true, "tokens": 120, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P01", "D041-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T025", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P02", "D041-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T026", "called": true, "tokens": 128, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P01", "D041-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T027", "called": true, "tokens": 138, "fallback": false, "letter": "D", "plan": {"assigned": ["D041-P02", "D041-P05", "D041-P11"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D041-T028", "called": true, "tokens": 138, "fallback": false, "letter": "E", "plan": {"assigned": ["D041-P01", "D041-P03", "D041-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D041-T029", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D041-P03"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T030", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P03", "D041-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T031", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P03", "D041-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D041-T032", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D041-T033", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D041-T034", "called": true, "tokens": 128, "fallback": false, "letter": "B", "plan": {"assigned": ["D041-P05", "D041-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T035", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T035", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T035", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T035", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T035", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T035", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T036", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P01"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T037", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P06", "D041-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T037", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P06", "D041-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T037", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P06", "D041-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T037", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P06", "D041-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T037", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P06", "D041-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T037", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P06", "D041-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T038", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D041-P06", "D041-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T039", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D041-P04"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T040", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D041-P05", "D041-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T041", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D041-T042", "called": true, "tokens": 118, "fallback": false, "letter": "D", "plan": {"assigned": ["D041-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T042", "called": true, "tokens": 118, "fallback": false, "letter": "D", "plan": {"assigned": ["D041-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T042", "called": true, "tokens": 118, "fallback": false, "letter": "D", "plan": {"assigned": ["D041-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T042", "called": true, "tokens": 118, "fallback": false, "letter": "D", "plan": {"assigned": ["D041-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T042", "called": true, "tokens": 118, "fallback": false, "letter": "D", "plan": {"assigned": ["D041-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D041-T042", "called": true, "tokens": 118, "fallback": false, "letter": "D", "plan": {"assigned": ["D041-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T013", "called": true, "tokens": 138, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P04", "D042-P06", "D042-P07"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D042-T014", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P07"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D042-T015", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T016", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T017", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D042-T018", "called": true, "tokens": 106, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P14"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T019", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T019", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T019", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T019", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T019", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T019", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T020", "called": true, "tokens": 104, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P01", "D042-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D042-T021", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D042-T022", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D042-T023", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P04", "D042-P10", "D042-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T023", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P04", "D042-P10", "D042-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T023", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P04", "D042-P10", "D042-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T023", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P04", "D042-P10", "D042-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T023", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P04", "D042-P10", "D042-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T023", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P04", "D042-P10", "D042-P11"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T024", "called": true, "tokens": 128, "fallback": false, "letter": "E", "plan": {"assigned": ["D042-P03", "D042-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T025", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P02", "D042-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T025", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P02", "D042-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T025", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P02", "D042-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T025", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P02", "D042-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T025", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P02", "D042-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T025", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P02", "D042-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T026", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D042-T027", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P05", "D042-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D042-T028", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D042-T029", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T030", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T031", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T032", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P08", "D042-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T033", "called": true, "tokens": 104, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P04", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T033", "called": true, "tokens": 104, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P04", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T033", "called": true, "tokens": 104, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P04", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T033", "called": true, "tokens": 104, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P04", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T033", "called": true, "tokens": 104, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P04", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T033", "called": true, "tokens": 104, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P04", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T034", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P12"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T035", "called": true, "tokens": 128, "fallback": false, "letter": "B", "plan": {"assigned": ["D042-P12", "D042-P13"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T036", "called": true, "tokens": 120, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P03", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T037", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P02", "D042-P09", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T037", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P02", "D042-P09", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T037", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P02", "D042-P09", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T037", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P02", "D042-P09", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T037", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P02", "D042-P09", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T037", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P02", "D042-P09", "D042-P10"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D042-T038", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "staffing_committee", "escalate": true}}
+{"task_id": "D042-T039", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P03", "D042-P08", "D042-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D042-T040", "called": true, "tokens": 118, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P04", "D042-P06", "D042-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D042-T041", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D042-P10", "D042-P12"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D042-T042", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D042-P02"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T013", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D043-T014", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D043-T015", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T015", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T015", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T015", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T015", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T015", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T016", "called": true, "tokens": 120, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P02", "D043-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T017", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P05"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T018", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D043-P07", "D043-P10"], "approver": "head_of_unit", "escalate": false}}
+{"task_id": "D043-T019", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D043-T020", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D043-T021", "called": true, "tokens": 118, "fallback": false, "letter": "B", "plan": {"assigned": ["D043-P03", "D043-P07", "D043-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T022", "called": true, "tokens": 118, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T023", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D043-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T024", "called": true, "tokens": 138, "fallback": false, "letter": "D", "plan": {"assigned": ["D043-P02", "D043-P13", "D043-P14"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T025", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D043-T026", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T027", "called": true, "tokens": 98, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P07", "D043-P10", "D043-P11"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T028", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T029", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P06", "D043-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T030", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T031", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T032", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P06"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T033", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T033", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T033", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T033", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T033", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T033", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T034", "called": true, "tokens": 106, "fallback": false, "letter": "B", "plan": {"assigned": ["D043-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T035", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D043-T036", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P03"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T037", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T037", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T037", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T037", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T037", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T037", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T038", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P09"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T039", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D043-P01"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T039", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D043-P01"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T039", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D043-P01"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T039", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D043-P01"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T039", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D043-P01"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T039", "called": true, "tokens": 100, "fallback": false, "letter": "B", "plan": {"assigned": ["D043-P01"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T040", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P06"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D043-T041", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D043-P01", "D043-P08"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D043-T042", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D043-P04", "D043-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T013", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P03"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T014", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T015", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P04", "D044-P05"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T016", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P01", "D044-P07", "D044-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T017", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P06", "D044-P07", "D044-P08"], "approver": "head_of_unit", "escalate": false}}
+{"task_id": "D044-T018", "called": true, "tokens": 120, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P02", "D044-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T019", "called": true, "tokens": 129, "fallback": false, "letter": "E", "plan": {"assigned": ["D044-P02", "D044-P05"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T020", "called": true, "tokens": 108, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P01", "D044-P03", "D044-P04"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T021", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T022", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T022", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T022", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T022", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T022", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T022", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T023", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T024", "called": true, "tokens": 112, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P05"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T025", "called": true, "tokens": 138, "fallback": false, "letter": "B", "plan": {"assigned": ["D044-P06", "D044-P13", "D044-P14"], "approver": "head_of_unit", "escalate": false}}
+{"task_id": "D044-T026", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D044-T027", "called": true, "tokens": 94, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T028", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P07"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T029", "called": true, "tokens": 106, "fallback": false, "letter": "B", "plan": {"assigned": ["D044-P08"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T030", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T031", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T031", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T031", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T031", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T031", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T031", "called": true, "tokens": 106, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P02"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T032", "called": true, "tokens": 120, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P05", "D044-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T033", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D044-T034", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P04", "D044-P09", "D044-P11"], "approver": "head_of_unit", "escalate": false}}
+{"task_id": "D044-T035", "called": true, "tokens": 128, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P05", "D044-P11"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T036", "called": false, "tokens": 0, "fallback": false, "letter": null, "plan": {"assigned": [], "approver": "duty_officer", "escalate": true}}
+{"task_id": "D044-T037", "called": true, "tokens": 96, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P01", "D044-P10"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T038", "called": true, "tokens": 100, "fallback": false, "letter": "A", "plan": {"assigned": ["D044-P04"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T039", "called": true, "tokens": 138, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P04", "D044-P05", "D044-P07"], "approver": "desk_manager", "escalate": false}}
+{"task_id": "D044-T040", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P07"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T041", "called": true, "tokens": 106, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P09"], "approver": "team_lead", "escalate": false}}
+{"task_id": "D044-T042", "called": true, "tokens": 112, "fallback": false, "letter": "C", "plan": {"assigned": ["D044-P02", "D044-P08"], "approver": "desk_manager", "escalate": false}}

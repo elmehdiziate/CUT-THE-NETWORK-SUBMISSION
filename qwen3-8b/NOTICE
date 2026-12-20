@@ -1,0 +1,7 @@
+Cut the Rework | STAG | Stream 1
+
+WORK-SELF starter kit
+Apache License 2.0. Copyright 2026 WORK-SELF Ltd.
+https://github.com/wolfmagdelinic-creator/cut-the-rework-kit
+
+The original README is KIT_README.md. We kept the kit code and data intact, added our work, expanded .gitignore and included the full Apache 2.0 licence. The original archive is kit.zip. The Qwen base model is distributed separately. See run.json for the model ID in the selected entry.
