@@ -4,8 +4,8 @@
   "params_b": 8.1907,
   "gpu": "NVIDIA A100-SXM4-80GB",
   "train_gpu_hours": 0.09097571625472221,
-  "eval_gpu_hours": 0.08623266313638892,
-  "tokens_per_plan": 90.53,
+  "eval_gpu_hours": 0.15408152513361112,
+  "tokens_per_plan": 89.81,
   "enable_thinking": false,
   "history": 6,
   "original_eval_gpu_hours": 0.012554378379444446,
@@ -114,7 +114,7 @@
     }
   ],
   "scope": "Top-level totals cover the submitted adapter. The experiment log records earlier work. Do not add its subtotals twice.",
-  "tokens_scope": "Mean input and output tokens per first-pass dev request, including escalations, until the hidden run.",
+  "tokens_scope": "Mean tokens per hidden task on its first pass including escalations. No labels are available.",
   "dev_full_tokens_per_plan": 90.53,
   "training": {
     "run": "qwen3-8b-sft-20261219-155437",
@@ -254,5 +254,74 @@
         "eval_gpu_hours": 0.0713
       }
     ]
+  },
+  "colab_sessions": [
+    {
+      "job": "dev",
+      "gpu": "NVIDIA L4",
+      "packages": [
+        "vllm==0.18.0",
+        "transformers==4.57.3"
+      ],
+      "complete": true,
+      "dev": {
+        "tasks": 240,
+        "right_first_time": 1.0,
+        "mean_correction_rounds": 0.0,
+        "unresolved": 0,
+        "escalation_cases_first_time": 1.0,
+        "run": "live-dev-full",
+        "split": "dev",
+        "drafter": "drafter:draft",
+        "maya_arm": "full",
+        "wall_clock_hours": 0.01,
+        "gpu": "NVIDIA L4",
+        "gpu_hours": 0.01,
+        "machine": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "first_model_calls": 194,
+        "first_fallbacks": 0,
+        "first_tokens_per_task": 90.53
+      },
+      "gpu_hours": 0.04442323502055555
+    },
+    {
+      "job": "hidden",
+      "gpu": "NVIDIA L4",
+      "packages": [
+        "vllm==0.18.0",
+        "transformers==4.57.3"
+      ],
+      "complete": true,
+      "dev_probe": {
+        "tasks": 1,
+        "right_first_time": 1.0,
+        "mean_correction_rounds": 0.0,
+        "unresolved": 0,
+        "escalation_cases_first_time": null,
+        "run": "warmup",
+        "split": "dev",
+        "drafter": "drafter:draft",
+        "maya_arm": "full",
+        "wall_clock_hours": 0.0004,
+        "gpu": "NVIDIA L4",
+        "gpu_hours": 0.0004,
+        "machine": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "first_model_calls": 1,
+        "first_fallbacks": 0,
+        "first_tokens_per_task": 118.0
+      },
+      "first_model_calls": 242,
+      "first_fallbacks": 0,
+      "first_tokens_per_task": 89.81,
+      "prediction_seconds": 24.175639270000033,
+      "gpu_hours": 0.02342562697666665
+    }
+  ],
+  "hidden_pass": {
+    "tasks": 300,
+    "sha256": "df20daf286548fea282c341e36d585724cd62251dedae27e9c1139baf6153046",
+    "seconds": 24.175639270000033,
+    "complete": true,
+    "gpu": "NVIDIA L4"
   }
 }

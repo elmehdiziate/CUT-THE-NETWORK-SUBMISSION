@@ -18,7 +18,7 @@
     "baselines/maya_staffing.py": "a8e753ac9918b159813aff3f537ab152a0ee0b74fac32e25a21ff37fc28200a9",
     "baselines/policy_only.py": "cf95467c40e683453ae5d7a743830957a6be43eefffeb6ee430a0274f65bf527",
     "colab_runner.py": "776681d9b24875a6c7a6ebd462ff34d6b1aa2990fa3b5c36d1681385f8896a56",
-    "compute.json": "975e77dffbb6f1969123e953785a5f2c2e7ad379a807e29b459d1063a3e935fe",
+    "compute.json": "d6736395a4bd99338967c3deabab5568962ab763b2572e52163672f2f26c4eee",
     "ctr/__init__.py": "b24686879d21b99653363410153fcd8b6e5655bfea9096bd8dab79b6ea3dff99",
     "ctr/run.py": "c2840137103a9540ede269220600e18b0223349eddc35c3c8638bd92ef915cbd",
     "ctr/score.py": "0364a803bf8f514c9e3fa8e3d9989e64d860b6b23f7cfde0d005025df953b36a",
@@ -47,6 +47,7 @@
     "streams/3_review_break_it.md": "40cc40af77dd02fcba471fd72ad9db4546bfff07e43d36ae87f3813c6be26f45",
     "streams/train_it/make_sft.py": "4f435ada542d68e7525e2062d319e4aa2b3d55a73d69cc304a0392b5fd320508",
     "streams/train_it/train_it_colab.ipynb": "77421180157630eca6d4ffc07e4cf5479c138d133f535e6ab3627a370d189141",
-    "verify.py": "e5c6d5535acf14006e38ec3869c031a9527fa570c8fbed0c173f9ec66ee007c9"
+    "verify.py": "e5c6d5535acf14006e38ec3869c031a9527fa570c8fbed0c173f9ec66ee007c9",
+    "predictions_hidden.jsonl": "df20daf286548fea282c341e36d585724cd62251dedae27e9c1139baf6153046"
   }
 }
